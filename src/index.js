@@ -12,6 +12,10 @@ const item2 = await createItem("lamborginni", 31.90, 3)
 await cartService.addItem(myCart, item1)
 await cartService.addItem(myCart, item2)
 
-console.log("Total of cart is:")
+await cartService.deleteItem(myCart, item1.name)
+
+await cartService.removeItem(myCart, item2)
+
+await cartService.displayCart(myCart)
 
 await cartService.calculateTotal(myCart);
